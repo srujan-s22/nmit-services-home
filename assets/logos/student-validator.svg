@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="NMIT Student Validator logo">
+  <path d="M60 6 L104 22 V58 C104 85 86 103 60 114 C34 103 16 85 16 58 V22 Z" fill="#16161b"/>
+  <circle cx="58" cy="44" r="11" fill="#ffffff"/>
+  <path d="M36 82 C36 67 46 60 58 60 C70 60 80 67 80 82 Z" fill="#ffffff"/>
+  <circle cx="80" cy="80" r="16" fill="#16161b"/>
+  <circle cx="80" cy="80" r="12" fill="#ffffff"/>
+  <path d="M74 80.5 L78.2 84.7 L86.2 75.8" fill="none" stroke="#16161b" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="NMIT Transport Management logo">
+  <circle cx="60" cy="60" r="56" fill="#16161b"/>
+  <rect x="33" y="29" width="54" height="53" rx="10" fill="#ffffff"/>
+  <rect x="39" y="36" width="42" height="20" rx="4" fill="#16161b"/>
+  <rect x="52" y="62" width="16" height="3.5" rx="1.75" fill="#16161b"/>
+  <circle cx="45.5" cy="72" r="4.5" fill="#16161b"/>
+  <circle cx="74.5" cy="72" r="4.5" fill="#16161b"/>
+  <rect x="40" y="82" width="9" height="11" rx="2.5" fill="#ffffff"/>
+  <rect x="71" y="82" width="9" height="11" rx="2.5" fill="#ffffff"/>
+</svg>
