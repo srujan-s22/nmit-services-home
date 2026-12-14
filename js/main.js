@@ -158,8 +158,6 @@
     draw(0);
     panel.classList.add('is-ready');
     play();
-    // Hovering the panel after it has finished plays it once more.
-    panel.addEventListener('mouseenter', function () { if (!timer && frame >= TOTAL) { play(); } });
   }
 
   /* ---- 5. Live service previews ---------------------------------------- */

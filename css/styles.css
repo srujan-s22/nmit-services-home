@@ -179,9 +179,6 @@ a:focus-visible, button:focus-visible {
 .hero__lead { margin-top: 30px; max-width: 540px; font-size: clamp(1rem, .9rem + .4vw, 1.1875rem); line-height: 1.6; color: var(--ink-soft); }
 .hero__actions { margin-top: 42px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; }
 .hero__actions .btn { min-height: 54px; }
-.hero__note { margin-top: 30px; display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--muted); }
-.hero__note svg { flex: none; color: var(--ink); }
-.hero__note strong { color: var(--ink); font-weight: 600; }
 .hero__panel { min-width: 0; width: 100%; max-width: 500px; justify-self: center; }
 
 /* Quick access panel */
@@ -227,19 +224,6 @@ a:focus-visible, button:focus-visible {
 .js .launch:not(.is-ready) [data-scramble],
 .js .launch:not(.is-ready) [data-tile] { visibility: hidden; animation: unhide 0s 2.5s forwards; }
 @keyframes unhide { to { visibility: visible; } }
-
-/* ---- Access strip ------------------------------------------------------- */
-.strip { border-block: 1px solid var(--line); background: var(--paper-2); }
-.strip__inner { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.strip__item { display: flex; gap: 18px; align-items: flex-start; padding: 36px 32px; border-left: 1px solid var(--line); }
-.strip__item:first-child { padding-left: 0; border-left: 0; }
-.strip__item:last-child { padding-right: 0; }
-.strip__icon {
-  flex: none; width: 44px; height: 44px; border-radius: 12px; background: var(--chip); color: var(--ink);
-  display: flex; align-items: center; justify-content: center;
-}
-.strip__title { font-size: 16px; font-weight: 600; }
-.strip__item p { margin-top: 4px; font-size: 14px; line-height: 1.6; color: var(--ink-soft); }
 
 /* ---- Services ----------------------------------------------------------- */
 .services { padding-block: clamp(64px, 9vw, 112px) 40px; }
@@ -417,10 +401,6 @@ a:focus-visible, button:focus-visible {
   .hero__panel { max-width: 560px; }
   .hero__grid, .hero__spot { background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px; }
   .hero__grid { -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 35%, transparent 85%); mask-image: linear-gradient(180deg, #000 0%, #000 35%, transparent 85%); }
-  .strip__inner { grid-template-columns: minmax(0, 1fr); }
-  .strip__item, .strip__item:first-child, .strip__item:last-child { padding: 22px 0; border-left: 0; border-bottom: 1px solid var(--line); }
-  .strip__item:last-child { border-bottom: 0; }
-  .strip { padding-block: 8px; }
 }
 
 @media (max-width: 720px) {
@@ -440,7 +420,6 @@ a:focus-visible, button:focus-visible {
   .hero__actions { flex-direction: column; align-items: stretch; margin-top: 28px; }
   .hero__lead { margin-top: 20px; }
   .hero__title { margin-top: 22px; }
-  .hero__note { margin-top: 22px; font-size: 13.5px; }
   .launch { border-radius: 22px; padding: 22px 16px 10px; }
   .launch__head { padding: 0 6px 14px; font-size: 11px; }
   .launch__item { gap: 14px; padding: 14px 6px; }
